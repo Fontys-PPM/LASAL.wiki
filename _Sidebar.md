@@ -1,0 +1,2 @@
+## [SRD](https://github.com/SaxionMechatronics/MINOR-InspectionDrone/blob/master/Documents/InspectionDroneSRD.pdf)
+## [FDD](https://github.com/SaxionMechatronics/MINOR-InspectionDrone/blob/master/Documents/InspectionDroneFDD.pdf)
