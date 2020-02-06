@@ -19,3 +19,5 @@ For the fundamentals of how LASAL Class 2 works and how the object oriented appr
 
 [9_Programming_with_SFC](files/lasal_course/9_Programming_with_SFC.pdf "9_Programming_with_SFC")
 
+# Help Function
+Pressing F1 on any class or instance will open up the SigmaTek help pages. These are quite useful for reference, since Google'ing for LASAL issues is not possible.
